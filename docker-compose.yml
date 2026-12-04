@@ -1,0 +1,92 @@
+version: '3.8'
+
+services:
+  # PostgreSQL Database
+  postgres:
+    image: postgres:15-alpine
+    container_name: vfo-postgres
+    environment:
+      POSTGRES_DB: vfo
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./backend/src/database/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - vfo-network
+
+  # Backend API
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: vfo-backend
+    environment:
+      - NODE_ENV=development
+      - PORT=4000
+      - DB_HOST=postgres
+      - DB_PORT=5432
+      - DB_NAME=vfo
+      - DB_USER=postgres
+      - DB_PASSWORD=postgres
+      - JWT_SECRET=vfo-super-secret-key-change-in-production
+      - CORS_ORIGIN=http://localhost:3000
+      - DEMO_MODE=true
+      - MARKET_DATA_PROVIDER=demo
+    ports:
+      - "4000:4000"
+    volumes:
+      - ./backend:/app
+      - /app/node_modules
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks:
+      - vfo-network
+    command: npm run dev
+
+  # Frontend
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: vfo-frontend
+    environment:
+      - VITE_API_URL=http://backend:4000/api
+      - VITE_WS_URL=ws://backend:4000
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+    depends_on:
+      - backend
+    networks:
+      - vfo-network
+    command: npm run dev -- --host
+
+  # Redis (for caching/sessions)
+  redis:
+    image: redis:7-alpine
+    container_name: vfo-redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    networks:
+      - vfo-network
+
+volumes:
+  postgres_data:
+  redis_data:
+
+networks:
+  vfo-network:
+    driver: bridge
