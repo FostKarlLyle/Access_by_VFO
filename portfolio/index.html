@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fajar Ramadhan — Portofolio Teknik Elektro</title>
+  <meta name="description" content="Portofolio mahasiswa Teknik Elektro: proyek elektronika, embedded system, otomasi, dan energi terbarukan." />
+  <meta name="theme-color" content="#0A0A0B" />
+  <link rel="preload" href="assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/inter-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="assets/css/style.css?v=1798726855" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23F8F9FA' stroke='%23E5E8EB'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='monospace' font-size='12' fill='%233F6A94'%3EFR%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+  <!-- Ikon SVG inline (sprite lucide + brand). Dipakai via <use href="#i-…">. -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true"><symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 5h16" />
+  <path d="M4 12h16" />
+  <path d="M4 19h16" /></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18" />
+  <path d="m6 6 12 12" /></symbol><symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10" />
+  <path d="M7 17 17 7" /></symbol><symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" /></symbol><symbol id="i-download" viewBox="0 0 24 24"><path d="M12 15V3" />
+  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+  <path d="m7 10 5 5 5-5" /></symbol><symbol id="i-external-link" viewBox="0 0 24 24"><path d="M15 3h6v6" />
+  <path d="M10 14 21 3" />
+  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" /></symbol><symbol id="i-mail" viewBox="0 0 24 24"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
+  <rect x="2" y="4" width="20" height="16" rx="2" /></symbol><symbol id="i-phone" viewBox="0 0 24 24"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /></symbol><symbol id="i-map-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+  <circle cx="12" cy="10" r="3" /></symbol><symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0" />
+  <circle cx="12" cy="12" r="3" /></symbol><symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14" />
+  <path d="M12 5v14" /></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5" /></symbol><symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6" /></symbol><symbol id="i-file-text" viewBox="0 0 24 24"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" />
+  <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" /></symbol><symbol id="i-calendar" viewBox="0 0 24 24"><path d="M8 2v3" />
+  <path d="M16 2v3" />
+  <rect x="3" y="3" width="18" height="18" rx="2" />
+  <path d="M3 9h18" /></symbol><symbol id="i-award" viewBox="0 0 24 24"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526" />
+  <circle cx="12" cy="8" r="6" /></symbol><symbol id="i-graduation-cap" viewBox="0 0 24 24"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" />
+  <path d="M22 10v6" />
+  <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" /></symbol><symbol id="i-briefcase" viewBox="0 0 24 24"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+  <rect width="20" height="14" x="2" y="6" rx="2" /></symbol><symbol id="i-cpu" viewBox="0 0 24 24"><path d="M12 20v2" />
+  <path d="M12 2v2" />
+  <path d="M17 20v2" />
+  <path d="M17 2v2" />
+  <path d="M2 12h2" />
+  <path d="M2 17h2" />
+  <path d="M2 7h2" />
+  <path d="M20 12h2" />
+  <path d="M20 17h2" />
+  <path d="M20 7h2" />
+  <path d="M7 20v2" />
+  <path d="M7 2v2" />
+  <rect x="4" y="4" width="16" height="16" rx="2" />
+  <rect x="8" y="8" width="8" height="8" rx="1" /></symbol><symbol id="i-code-xml" viewBox="0 0 24 24"><path d="m18 16 4-4-4-4" />
+  <path d="m6 8-4 4 4 4" />
+  <path d="m14.5 4-5 16" /></symbol><symbol id="i-gauge" viewBox="0 0 24 24"><path d="m12 14 4-4" />
+  <path d="M3.34 19a10 10 0 1 1 17.32 0" /></symbol><symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z" /></symbol><symbol id="i-circuit-board" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2" />
+  <path d="M11 9h4a2 2 0 0 0 2-2V3" />
+  <circle cx="9" cy="9" r="2" />
+  <path d="M7 21v-4a2 2 0 0 1 2-2h4" />
+  <circle cx="15" cy="15" r="2" /></symbol><symbol id="i-settings" viewBox="0 0 24 24"><path d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915" />
+  <circle cx="12" cy="12" r="3" /></symbol><symbol id="i-zap" viewBox="0 0 24 24"><path d="M15.914 4a1.5 1.5 0 0 0-2.474-1.561l-9 9A1.5 1.5 0 0 0 5.5 14h4.002a.5.5 0 0 1 .471.666L8.086 20a1.5 1.5 0 0 0 2.475 1.56l9-9A1.5 1.5 0 0 0 18.5 10h-3.997a.5.5 0 0 1-.472-.667z" /></symbol><symbol id="i-activity" viewBox="0 0 24 24"><path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2" /></symbol><symbol id="i-send" viewBox="0 0 24 24"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z" />
+  <path d="M20.7 3.3 9.34 14.66" /></symbol><symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" />
+  <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" />
+  <path d="M2 12h20" /></symbol><symbol id="i-github" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></symbol><symbol id="i-instagram" viewBox="0 0 24 24"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></symbol><symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></symbol></svg>
+
+  <a class="skip-link" href="#main">Lewati ke konten</a>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="site-header" id="top">
+    <nav class="container nav" aria-label="Navigasi utama">
+      <a class="logo" href="#home" aria-label="Fajar Ramadhan — kembali ke beranda">
+        <span class="logo__mark" aria-hidden="true">FR</span>
+        <span class="logo__text">Fajar Ramadhan<small>Teknik Elektro</small></span>
+      </a>
+
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Buka menu">
+        <svg class="icon icon-open" aria-hidden="true"><use href="#i-menu"/></svg>
+        <svg class="icon icon-close" aria-hidden="true"><use href="#i-x"/></svg>
+      </button>
+
+      <ul class="nav__links" id="nav-links">
+        <li><a class="nav__link" href="#home">Home</a></li>
+        <li><a class="nav__link" href="#about">About</a></li>
+        <li><a class="nav__link" href="#skills">Skills</a></li>
+        <li><a class="nav__link" href="#projects">Projects</a></li>
+        <li><a class="nav__link" href="#experience">Experience</a></li>
+        <li><a class="nav__link" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero__accent" aria-hidden="true">
+        <!-- Aksen geometris tipis: grid teknik + lingkaran & garis referensi -->
+        <svg viewBox="0 0 1200 600" preserveAspectRatio="xMaxYMin slice" fill="none" stroke="currentColor" stroke-width="1">
+          <g opacity="0.55">
+            <line x1="0" y1="120" x2="1200" y2="120"/>
+            <line x1="0" y1="240" x2="1200" y2="240" opacity="0.5"/>
+            <line x1="0" y1="360" x2="1200" y2="360" opacity="0.35"/>
+            <line x1="820" y1="0" x2="820" y2="600" opacity="0.4"/>
+            <line x1="960" y1="0" x2="960" y2="600" opacity="0.25"/>
+          </g>
+          <circle cx="960" cy="240" r="150" opacity="0.5"/>
+          <circle cx="960" cy="240" r="96" stroke-dasharray="3 7" opacity="0.6"/>
+          <path d="M820 120 h60 l24 24 h56" opacity="0.7"/>
+          <circle cx="820" cy="120" r="3" fill="currentColor" stroke="none"/>
+          <circle cx="1110" cy="240" r="3" fill="currentColor" stroke="none"/>
+        </svg>
+      </div>
+
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="hero__kicker">Mahasiswa Teknik Elektro · Universitas Jember</p>
+          <h1 class="hero__name" id="hero-title">Fajar Ramadhan</h1>
+          <p class="hero__role">Electrical Engineering Student</p>
+          <div class="hero__meta">
+            <span><svg class="icon" aria-hidden="true"><use href="#i-graduation-cap"/></svg>Angkatan 2023</span>
+            <span><svg class="icon" aria-hidden="true"><use href="#i-map-pin"/></svg>Jember, Jawa Timur</span>
+          </div>
+          <p class="hero__desc">
+            Saya fokus pada elektronika, sistem embedded, dan otomasi industri. Tertarik membangun
+            perangkat yang andal, hemat energi, dan mudah dipelihara.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#projects">Lihat Proyek
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+            <a class="btn btn--ghost" href="#contact">
+              <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>Hubungi Saya</a>
+          </div>
+        </div>
+
+        <figure class="hero__photo">
+          <div class="hero__photo-frame">
+            <img src="assets/img/profile.jpg" width="1752" height="2336" alt="Foto profil Fajar Ramadhan" fetchpriority="high" />
+          </div>
+          <figcaption class="hero__photo-tag">
+            <strong>Fokus saat ini</strong>
+            Embedded System &amp; Otomasi
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">About</p>
+          <h2 id="about-title">Tentang saya</h2>
+        </header>
+
+        <div class="about__grid">
+          <div class="about__text">
+            <p>
+              Saya mahasiswa Teknik Elektro yang menyukai proses dari ide hingga prototipe berfungsi.
+              Sebagian besar waktu saya habis untuk merancang rangkaian, menulis firmware, dan menguji
+              sistem di laboratorium.
+            </p>
+            <p>
+              Saat ini saya aktif mengembangkan proyek monitoring energi dan kontrol otomatis. Saya
+              percaya rekayasa yang baik itu sederhana, terdokumentasi, dan bisa dipahami tim.
+            </p>
+          </div>
+
+          <div class="info-list">
+            <article class="info-item">
+              <span class="info-item__icon" aria-hidden="true"><svg class="icon"><use href="#i-graduation-cap"/></svg></span>
+              <div>
+                <h3>Pendidikan</h3>
+                <p>S1 Teknik Elektro</p>
+                <small>Universitas Jember · 2023 – sekarang</small>
+              </div>
+            </article>
+            <article class="info-item">
+              <span class="info-item__icon" aria-hidden="true"><svg class="icon"><use href="#i-zap"/></svg></span>
+              <div>
+                <h3>Minat</h3>
+                <div class="tag-list">
+                  <span class="tag">Embedded</span>
+                  <span class="tag">Otomasi</span>
+                  <span class="tag">Energi Terbarukan</span>
+                  <span class="tag">PCB Design</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section section--alt" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Skills</p>
+          <h2 id="skills-title">Alat dan bahasa yang saya <span class="grad">pelajari &amp; gunakan</span></h2>
+          <p class="section-lead">Setiap skill menunjukkan tingkat kemampuan saya saat ini, berdasarkan praktikum, project kecil, dan eksperimen mandiri.</p>
+        </header>
+
+        <div class="skill-filters" role="group" aria-label="Filter kategori skill">
+          <button class="skill-filter is-active" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="skill-filter" type="button" data-filter="hardware" aria-pressed="false">Hardware</button>
+          <button class="skill-filter" type="button" data-filter="electronics" aria-pressed="false">Electronics</button>
+          <button class="skill-filter" type="button" data-filter="software" aria-pressed="false">Software</button>
+          <button class="skill-filter" type="button" data-filter="systems" aria-pressed="false">Systems</button>
+        </div>
+
+        <div class="skills__grid">
+          <article class="skill-card" data-cat="systems">
+            <div class="skill-top">
+              <span class="skill-icon" aria-hidden="true"><svg class="icon"><use href="#i-settings"/></svg></span>
+              <div>
+                <h3>Internet of Things</h3>
+                <span class="skill-cat">SYSTEMS</span>
+              </div>
+            </div>
+            <p class="skill-desc">Menghubungkan sensor ke cloud dan dashboard monitoring.</p>
+            <div class="skill-foot">
+              <span class="skill-level">Practicing</span>
+              <span class="skill-bars" role="img" aria-label="Tingkat Practicing: 2 dari 3"><i class="on"></i><i class="on"></i><i></i></span>
+            </div>
+          </article>
+          <article class="skill-card" data-cat="hardware">
+            <div class="skill-top">
+              <span class="skill-icon" aria-hidden="true"><svg class="icon"><use href="#i-cpu"/></svg></span>
+              <div>
+                <h3>Microcontroller</h3>
+                <span class="skill-cat">HARDWARE</span>
+              </div>
+            </div>
+            <p class="skill-desc">ESP32 dan AVR: GPIO, PWM, ADC, komunikasi serial.</p>
+            <div class="skill-foot">
+              <span class="skill-level">Practicing</span>
+              <span class="skill-bars" role="img" aria-label="Tingkat Practicing: 2 dari 3"><i class="on"></i><i class="on"></i><i></i></span>
+            </div>
+          </article>
+          <article class="skill-card" data-cat="hardware">
+            <div class="skill-top">
+              <span class="skill-icon" aria-hidden="true"><svg class="icon"><use href="#i-circuit-board"/></svg></span>
+              <div>
+                <h3>Arduino</h3>
+                <span class="skill-cat">HARDWARE</span>
+              </div>
+            </div>
+            <p class="skill-desc">Prototyping cepat untuk project kuliah dan eksperimen.</p>
+            <div class="skill-foot">
+              <span class="skill-level">Practicing</span>
+              <span class="skill-bars" role="img" aria-label="Tingkat Practicing: 2 dari 3"><i class="on"></i><i class="on"></i><i></i></span>
+            </div>
+          </article>
+          <article class="skill-card" data-cat="electronics">
+            <div class="skill-top">
+              <span class="skill-icon" aria-hidden="true"><svg class="icon"><use href="#i-zap"/></svg></span>
+              <div>
+                <h3>Basic Electronics</h3>
+                <span class="skill-cat">ELECTRONICS</span>
+              </div>
+            </div>
+            <p class="skill-desc">Hukum Ohm, rangkaian RLC, pembagi tegangan, dioda.</p>
+            <div class="skill-foot">
+              <span class="skill-level">Practicing</span>
+              <span class="skill-bars" role="img" aria-label="Tingkat Practicing: 2 dari 3"><i class="on"></i><i class="on"></i><i></i></span>
+            </div>
+          </article>
+          <article class="skill-card" data-cat="electronics">
+            <div class="skill-top">
+              <span class="skill-icon" aria-hidden="true"><svg class="icon"><use href="#i-circuit-board"/></svg></span>
+              <div>
+                <h3>PCB Design</h3>
+                <span class="skill-cat">ELECTRONICS</span>
+              </div>
+            </div>
+            <p class="skill-desc">Membuat skematik dan layout PCB dengan KiCad.</p>
+            <div class="skill-foot">
+              <span class="skill-level">Familiar</span>
+              <span class="skill-bars" role="img" aria-label="Tingkat Familiar: 1 dari 3"><i class="on"></i><i></i><i></i></span>
+            </div>
+          </article>
+          <article class="skill-card" data-cat="software">
+            <div class="skill-top">
+              <span class="skill-icon" aria-hidden="true"><svg class="icon"><use href="#i-code-xml"/></svg></span>
+              <div>
+                <h3>C / C++</h3>
+                <span class="skill-cat">SOFTWARE</span>
+              </div>
+            </div>
+            <p class="skill-desc">Bahasa utama untuk memprogram embedded device.</p>
+            <div class="skill-foot">
+              <span class="skill-level">Practicing</span>
+              <span class="skill-bars" role="img" aria-label="Tingkat Practicing: 2 dari 3"><i class="on"></i><i class="on"></i><i></i></span>
+            </div>
+          </article>
+          <article class="skill-card" data-cat="software">
+            <div class="skill-top">
+              <span class="skill-icon" aria-hidden="true"><svg class="icon"><use href="#i-code-xml"/></svg></span>
+              <div>
+                <h3>Python</h3>
+                <span class="skill-cat">SOFTWARE</span>
+              </div>
+            </div>
+            <p class="skill-desc">Scripting, olah data sensor, dan otomasi sederhana.</p>
+            <div class="skill-foot">
+              <span class="skill-level">Familiar</span>
+              <span class="skill-bars" role="img" aria-label="Tingkat Familiar: 1 dari 3"><i class="on"></i><i></i><i></i></span>
+            </div>
+          </article>
+          <article class="skill-card" data-cat="systems">
+            <div class="skill-top">
+              <span class="skill-icon" aria-hidden="true"><svg class="icon"><use href="#i-settings"/></svg></span>
+              <div>
+                <h3>PLC &amp; Otomasi</h3>
+                <span class="skill-cat">SYSTEMS</span>
+              </div>
+            </div>
+            <p class="skill-desc">Ladder logic dan HMI sederhana pada Siemens S7-1200.</p>
+            <div class="skill-foot">
+              <span class="skill-level">Familiar</span>
+              <span class="skill-bars" role="img" aria-label="Tingkat Familiar: 1 dari 3"><i class="on"></i><i></i><i></i></span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Projects</p>
+          <h2 id="projects-title">Proyek pilihan</h2>
+          <p class="section-lead">Beberapa proyek dari perkuliahan dan kerja mandiri, mulai dari prototipe hingga sistem yang sudah diuji.</p>
+        </header>
+
+        <div class="projects__grid">
+          <article class="project-card reveal">
+            <div class="project-card__media"><img src="assets/img/projects/smart-energy-meter.svg" width="800" height="600" alt="Ilustrasi sistem smart energy meter berbasis ESP32" loading="lazy" /></div>
+            <div class="project-card__body">
+              <h3>Smart Energy Meter</h3>
+              <p>Pengukur tegangan, arus, dan konsumsi energi rumah tangga dengan data yang dikirim ke dashboard web.</p>
+              <div class="project-card__stack">
+                <span class="stack">ESP32</span><span class="stack">PZEM-004T</span><span class="stack">MQTT</span>
+              </div>
+              <a class="project-card__link" href="#contact">Diskusikan proyek ini
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-card__media"><img src="assets/img/projects/line-follower.svg" width="800" height="600" alt="Ilustrasi robot line follower dengan kontrol PID" loading="lazy" /></div>
+            <div class="project-card__body">
+              <h3>Line Follower Robot</h3>
+              <p>Robot pengikut garis dengan sensor array dan kontrol PID untuk menjaga kestabilan gerak pada lintasan melengkung.</p>
+              <div class="project-card__stack">
+                <span class="stack">Arduino</span><span class="stack">C++</span><span class="stack">PID</span>
+              </div>
+              <a class="project-card__link" href="#contact">Diskusikan proyek ini
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-card__media"><img src="assets/img/projects/solar-monitoring.svg" width="800" height="600" alt="Ilustrasi panel surya dengan logger data" loading="lazy" /></div>
+            <div class="project-card__body">
+              <h3>Solar Panel Monitoring</h3>
+              <p>Logger sederhana untuk memantau tegangan dan suhu panel surya kecil, disimpan ke kartu SD untuk analisis.</p>
+              <div class="project-card__stack">
+                <span class="stack">Arduino</span><span class="stack">Sensor INA219</span><span class="stack">Python</span>
+              </div>
+              <a class="project-card__link" href="#contact">Diskusikan proyek ini
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-card__media"><img src="assets/img/projects/bench-supply.svg" width="800" height="600" alt="Ilustrasi catu daya variabel berbasis LM317" loading="lazy" /></div>
+            <div class="project-card__body">
+              <h3>Variable Bench Power Supply</h3>
+              <p>Catu daya linier 0–30 V dengan batas arus dan indikator tampilan, dirancang dan dirakit dari PCB sendiri.</p>
+              <div class="project-card__stack">
+                <span class="stack">LM317</span><span class="stack">KiCad</span><span class="stack">Analog</span>
+              </div>
+              <a class="project-card__link" href="#contact">Diskusikan proyek ini
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-card__media"><img src="assets/img/projects/irrigation.svg" width="800" height="600" alt="Ilustrasi sistem irigasi otomatis dengan pompa dan sensor" loading="lazy" /></div>
+            <div class="project-card__body">
+              <h3>Smart Irrigation Controller</h3>
+              <p>Pengendali pompa air otomatis berdasarkan kelembapan tanah, dengan logika histeresis agar pompa tidak berulang-ulang.</p>
+              <div class="project-card__stack">
+                <span class="stack">Arduino UNO</span><span class="stack">Relay</span><span class="stack">C++</span>
+              </div>
+              <a class="project-card__link" href="#contact">Diskusikan proyek ini
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-card__media"><img src="assets/img/projects/plc-conveyor.svg" width="800" height="600" alt="Ilustrasi sistem konveyor dengan PLC dan HMI" loading="lazy" /></div>
+            <div class="project-card__body">
+              <h3>PLC Conveyor Sorting</h3>
+              <p>Simulasi sistem penyortiran konveyor menggunakan PLC S7-1200 dan tampilan HMI untuk memantau status proses.</p>
+              <div class="project-card__stack">
+                <span class="stack">Siemens S7-1200</span><span class="stack">TIA Portal</span><span class="stack">Ladder</span>
+              </div>
+              <a class="project-card__link" href="#contact">Diskusikan proyek ini
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE & EDUCATION ============ -->
+    <section class="section section--alt" id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Experience &amp; Education</p>
+          <h2 id="experience-title">Pengalaman &amp; pendidikan</h2>
+        </header>
+
+        <div class="timelines">
+          <div>
+            <h3 class="timeline__title"><svg class="icon" aria-hidden="true"><use href="#i-briefcase"/></svg>Pengalaman</h3>
+            <ol class="timeline">
+              <li class="timeline__item is-current">
+                <p class="timeline__date">2025 – sekarang</p>
+                <h3>Asisten Praktikum Elektronika Dasar</h3>
+                <p class="timeline__org">Laboratorium Teknik Elektro, Universitas Jember</p>
+                <p>Membimbing praktikum rangkaian dasar, memeriksa laporan, dan membantu mahasiswa men-debug rangkaian.</p>
+              </li>
+              <li class="timeline__item">
+                <p class="timeline__date">2024 – 2025</p>
+                <h3>Anggota Tim Riset Robotika</h3>
+                <p class="timeline__org">Kelompok Studi Robotika Kampus</p>
+                <p>Mengembangkan prototipe robot beroda dan mendokumentasikan hasil pengujian untuk lomba tingkat nasional.</p>
+              </li>
+            </ol>
+          </div>
+
+          <div>
+            <h3 class="timeline__title"><svg class="icon" aria-hidden="true"><use href="#i-graduation-cap"/></svg>Pendidikan</h3>
+            <ol class="timeline">
+              <li class="timeline__item is-current">
+                <p class="timeline__date">2023 – sekarang</p>
+                <h3>S1 Teknik Elektro</h3>
+                <p class="timeline__org">Universitas Jember</p>
+                <p>Fokus pada sistem kendali, elektronika daya, dan sistem tenaga listrik. IPK: 3,xx / 4,00.</p>
+              </li>
+              <li class="timeline__item">
+                <p class="timeline__date">2020 – 2023</p>
+                <h3>SMA Jurusan IPA</h3>
+                <p class="timeline__org">Sekolah Menengah Atas, Jawa Timur</p>
+                <p>Aktif dalam kegiatan ekstrakurikuler robotika dan olimpiade sains.</p>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CERTIFICATES ============ -->
+    <section class="section" id="certificates" aria-labelledby="certs-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Certificates</p>
+          <h2 id="certs-title">Sertifikat</h2>
+          <p class="section-lead">Klik sertifikat untuk melihat ukuran penuh.</p>
+        </header>
+
+        <div class="certs__grid">
+          <button class="cert reveal" type="button" data-full="assets/img/certificates/plc-fundamentals.svg" data-title="PLC Programming Fundamentals">
+            <span class="cert__media"><img src="assets/img/certificates/plc-fundamentals.svg" width="800" height="600" alt="Sertifikat PLC Programming Fundamentals" loading="lazy" /></span>
+            <span class="cert__body">
+              <h3>PLC Programming Fundamentals</h3>
+              <p>Omron Education Center · 2025</p>
+              <span class="cert__view">Lihat sertifikat <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></span>
+            </span>
+          </button>
+          <button class="cert reveal" type="button" data-full="assets/img/certificates/pcb-kicad.svg" data-title="PCB Design with KiCad">
+            <span class="cert__media"><img src="assets/img/certificates/pcb-kicad.svg" width="800" height="600" alt="Sertifikat PCB Design with KiCad" loading="lazy" /></span>
+            <span class="cert__body">
+              <h3>PCB Design with KiCad</h3>
+              <p>IEEE UNEJ Student Branch · 2024</p>
+              <span class="cert__view">Lihat sertifikat <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></span>
+            </span>
+          </button>
+          <button class="cert reveal" type="button" data-full="assets/img/certificates/power-electronics.svg" data-title="Power Electronics">
+            <span class="cert__media"><img src="assets/img/certificates/power-electronics.svg" width="800" height="600" alt="Sertifikat Power Electronics" loading="lazy" /></span>
+            <span class="cert__body">
+              <h3>Power Electronics</h3>
+              <p>Coursera · 2024</p>
+              <span class="cert__view">Lihat sertifikat <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></span>
+            </span>
+          </button>
+          <button class="cert reveal" type="button" data-full="assets/img/certificates/arduino-fundamentals.svg" data-title="Arduino Fundamentals">
+            <span class="cert__media"><img src="assets/img/certificates/arduino-fundamentals.svg" width="800" height="600" alt="Sertifikat Arduino Fundamentals" loading="lazy" /></span>
+            <span class="cert__body">
+              <h3>Arduino Fundamentals</h3>
+              <p>Dicoding Indonesia · 2023</p>
+              <span class="cert__view">Lihat sertifikat <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></span>
+            </span>
+          </button>
+          <button class="cert reveal" type="button" data-full="assets/img/certificates/instalasi-tenaga-listrik.svg" data-title="Instalasi Tenaga Listrik">
+            <span class="cert__media"><img src="assets/img/certificates/instalasi-tenaga-listrik.svg" width="800" height="600" alt="Sertifikat Instalasi Tenaga Listrik" loading="lazy" /></span>
+            <span class="cert__body">
+              <h3>Instalasi Tenaga Listrik</h3>
+              <p>BNSP · LSP Ketenagalistrikan · 2024</p>
+              <span class="cert__view">Lihat sertifikat <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></span>
+            </span>
+          </button>
+          <button class="cert reveal" type="button" data-full="assets/img/certificates/python-data-analysis.svg" data-title="Python untuk Data Analysis">
+            <span class="cert__media"><img src="assets/img/certificates/python-data-analysis.svg" width="800" height="600" alt="Sertifikat Python untuk Data Analysis" loading="lazy" /></span>
+            <span class="cert__body">
+              <h3>Python untuk Data Analysis</h3>
+              <p>Dicoding Indonesia · 2023</p>
+              <span class="cert__view">Lihat sertifikat <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lightbox sertifikat -->
+    <dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-title">
+      <div class="lightbox__inner">
+        <div class="lightbox__head">
+          <h3 id="lightbox-title">Sertifikat</h3>
+          <button class="lightbox__close" type="button" data-close aria-label="Tutup">
+            <svg class="icon" aria-hidden="true"><use href="#i-x"/></svg>
+          </button>
+        </div>
+        <div class="lightbox__img">
+          <img id="lightbox-img" src="" alt="" />
+        </div>
+      </div>
+    </dialog>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section section--alt" id="contact" aria-labelledby="contact-title">
+      <div class="container contact">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Mari berdiskusi</h2>
+          <p class="contact__lead">
+            Terbuka untuk kolaborasi proyek, magang, atau sekadar berbagi ide tentang elektronika dan otomasi.
+            Pesan melalui email biasanya saya balas dalam 1–2 hari kerja.
+          </p>
+          <div class="contact__primary">
+            <a class="btn btn--primary" href="mailto:fajar.ramadhan@example.com">
+              <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>Kirim Email</a>
+            <a class="btn btn--ghost" href="https://www.linkedin.com/in/username" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn</a>
+          </div>
+        </div>
+
+        <ul class="contact__list">
+          <li>
+            <a class="contact__link" href="mailto:fajar.ramadhan@example.com">
+              <span class="contact__link-icon" aria-hidden="true"><svg class="icon"><use href="#i-mail"/></svg></span>
+              <span class="contact__link-text"><small>Email</small><span>fajar.ramadhan@example.com</span></span>
+              <svg class="icon icon-arrow" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+            </a>
+          </li>
+          <li>
+            <a class="contact__link" href="https://www.linkedin.com/in/username" target="_blank" rel="noopener noreferrer">
+              <span class="contact__link-icon" aria-hidden="true"><svg class="icon icon--brand"><use href="#i-linkedin"/></svg></span>
+              <span class="contact__link-text"><small>LinkedIn</small><span>linkedin.com/in/username</span></span>
+              <svg class="icon icon-arrow" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+            </a>
+          </li>
+          <li>
+            <a class="contact__link" href="https://github.com/username" target="_blank" rel="noopener noreferrer">
+              <span class="contact__link-icon" aria-hidden="true"><svg class="icon icon--brand"><use href="#i-github"/></svg></span>
+              <span class="contact__link-text"><small>GitHub</small><span>github.com/username</span></span>
+              <svg class="icon icon-arrow" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+            </a>
+          </li>
+          <li>
+            <a class="contact__link" href="https://www.instagram.com/username" target="_blank" rel="noopener noreferrer">
+              <span class="contact__link-icon" aria-hidden="true"><svg class="icon icon--brand"><use href="#i-instagram"/></svg></span>
+              <span class="contact__link-text"><small>Instagram</small><span>@username</span></span>
+              <svg class="icon icon-arrow" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 Fajar Ramadhan · Dibangun dengan HTML, CSS, dan JavaScript murni.</p>
+      <div class="site-footer__social">
+        <a class="social-btn" href="https://github.com/username" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg class="icon icon--brand" aria-hidden="true"><use href="#i-github"/></svg></a>
+        <a class="social-btn" href="https://www.linkedin.com/in/username" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg class="icon icon--brand" aria-hidden="true"><use href="#i-linkedin"/></svg></a>
+        <a class="social-btn" href="https://www.instagram.com/username" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg class="icon icon--brand" aria-hidden="true"><use href="#i-instagram"/></svg></a>
+        <a class="social-btn" href="mailto:fajar.ramadhan@example.com" aria-label="Email"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js?v=1798726855" defer></script>
+</body>
+</html>
