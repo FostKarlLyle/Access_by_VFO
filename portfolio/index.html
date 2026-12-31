@@ -8,7 +8,7 @@
   <meta name="theme-color" content="#0A0A0B" />
   <link rel="preload" href="assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="assets/fonts/inter-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="assets/css/style.css?v=1798726480" />
+  <link rel="stylesheet" href="assets/css/style.css?v=1798726855" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23F8F9FA' stroke='%23E5E8EB'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='monospace' font-size='12' fill='%233F6A94'%3EFR%3C/text%3E%3C/svg%3E" />
 </head>
 <body>
@@ -196,64 +196,130 @@
       <div class="container">
         <header class="section-head">
           <p class="eyebrow">Skills</p>
-          <h2 id="skills-title">Keahlian &amp; alat</h2>
-          <p class="section-lead">Dikelompokkan berdasarkan bidang. Daftar ini menunjukkan area yang sudah saya pakai dalam kuliah dan proyek.</p>
+          <h2 id="skills-title">Alat dan bahasa yang saya <span class="grad">pelajari &amp; gunakan</span></h2>
+          <p class="section-lead">Setiap skill menunjukkan tingkat kemampuan saya saat ini, berdasarkan praktikum, project kecil, dan eksperimen mandiri.</p>
         </header>
 
+        <div class="skill-filters" role="group" aria-label="Filter kategori skill">
+          <button class="skill-filter is-active" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="skill-filter" type="button" data-filter="hardware" aria-pressed="false">Hardware</button>
+          <button class="skill-filter" type="button" data-filter="electronics" aria-pressed="false">Electronics</button>
+          <button class="skill-filter" type="button" data-filter="software" aria-pressed="false">Software</button>
+          <button class="skill-filter" type="button" data-filter="systems" aria-pressed="false">Systems</button>
+        </div>
+
         <div class="skills__grid">
-          <article class="skill-card reveal">
-            <div class="skill-card__icon" aria-hidden="true"><svg class="icon"><use href="#i-code-xml"/></svg></div>
-            <h3>Pemrograman</h3>
-            <ul>
-              <li>C / C++</li>
-              <li>Python</li>
-              <li>MATLAB / Simulink</li>
-            </ul>
+          <article class="skill-card" data-cat="systems">
+            <div class="skill-top">
+              <span class="skill-icon" aria-hidden="true"><svg class="icon"><use href="#i-settings"/></svg></span>
+              <div>
+                <h3>Internet of Things</h3>
+                <span class="skill-cat">SYSTEMS</span>
+              </div>
+            </div>
+            <p class="skill-desc">Menghubungkan sensor ke cloud dan dashboard monitoring.</p>
+            <div class="skill-foot">
+              <span class="skill-level">Practicing</span>
+              <span class="skill-bars" role="img" aria-label="Tingkat Practicing: 2 dari 3"><i class="on"></i><i class="on"></i><i></i></span>
+            </div>
           </article>
-          <article class="skill-card reveal">
-            <div class="skill-card__icon" aria-hidden="true"><svg class="icon"><use href="#i-cpu"/></svg></div>
-            <h3>Embedded &amp; IoT</h3>
-            <ul>
-              <li>Arduino, ESP32</li>
-              <li>Protokol I²C, SPI, UART</li>
-              <li>MQTT dan dashboard sensor</li>
-            </ul>
+          <article class="skill-card" data-cat="hardware">
+            <div class="skill-top">
+              <span class="skill-icon" aria-hidden="true"><svg class="icon"><use href="#i-cpu"/></svg></span>
+              <div>
+                <h3>Microcontroller</h3>
+                <span class="skill-cat">HARDWARE</span>
+              </div>
+            </div>
+            <p class="skill-desc">ESP32 dan AVR: GPIO, PWM, ADC, komunikasi serial.</p>
+            <div class="skill-foot">
+              <span class="skill-level">Practicing</span>
+              <span class="skill-bars" role="img" aria-label="Tingkat Practicing: 2 dari 3"><i class="on"></i><i class="on"></i><i></i></span>
+            </div>
           </article>
-          <article class="skill-card reveal">
-            <div class="skill-card__icon" aria-hidden="true"><svg class="icon"><use href="#i-circuit-board"/></svg></div>
-            <h3>Elektronika &amp; PCB</h3>
-            <ul>
-              <li>Analisis rangkaian analog</li>
-              <li>Desain PCB (KiCad)</li>
-              <li>Pengukuran dengan osiloskop</li>
-            </ul>
+          <article class="skill-card" data-cat="hardware">
+            <div class="skill-top">
+              <span class="skill-icon" aria-hidden="true"><svg class="icon"><use href="#i-circuit-board"/></svg></span>
+              <div>
+                <h3>Arduino</h3>
+                <span class="skill-cat">HARDWARE</span>
+              </div>
+            </div>
+            <p class="skill-desc">Prototyping cepat untuk project kuliah dan eksperimen.</p>
+            <div class="skill-foot">
+              <span class="skill-level">Practicing</span>
+              <span class="skill-bars" role="img" aria-label="Tingkat Practicing: 2 dari 3"><i class="on"></i><i class="on"></i><i></i></span>
+            </div>
           </article>
-          <article class="skill-card reveal">
-            <div class="skill-card__icon" aria-hidden="true"><svg class="icon"><use href="#i-settings"/></svg></div>
-            <h3>Otomasi &amp; Kontrol</h3>
-            <ul>
-              <li>PLC Siemens S7-1200</li>
-              <li>Sistem kontrol PID</li>
-              <li>Desain HMI sederhana</li>
-            </ul>
+          <article class="skill-card" data-cat="electronics">
+            <div class="skill-top">
+              <span class="skill-icon" aria-hidden="true"><svg class="icon"><use href="#i-zap"/></svg></span>
+              <div>
+                <h3>Basic Electronics</h3>
+                <span class="skill-cat">ELECTRONICS</span>
+              </div>
+            </div>
+            <p class="skill-desc">Hukum Ohm, rangkaian RLC, pembagi tegangan, dioda.</p>
+            <div class="skill-foot">
+              <span class="skill-level">Practicing</span>
+              <span class="skill-bars" role="img" aria-label="Tingkat Practicing: 2 dari 3"><i class="on"></i><i class="on"></i><i></i></span>
+            </div>
           </article>
-          <article class="skill-card reveal">
-            <div class="skill-card__icon" aria-hidden="true"><svg class="icon"><use href="#i-zap"/></svg></div>
-            <h3>Tenaga &amp; Energi</h3>
-            <ul>
-              <li>Instalasi tenaga listrik</li>
-              <li>Sistem PLTS dasar</li>
-              <li>Perhitungan beban dan daya</li>
-            </ul>
+          <article class="skill-card" data-cat="electronics">
+            <div class="skill-top">
+              <span class="skill-icon" aria-hidden="true"><svg class="icon"><use href="#i-circuit-board"/></svg></span>
+              <div>
+                <h3>PCB Design</h3>
+                <span class="skill-cat">ELECTRONICS</span>
+              </div>
+            </div>
+            <p class="skill-desc">Membuat skematik dan layout PCB dengan KiCad.</p>
+            <div class="skill-foot">
+              <span class="skill-level">Familiar</span>
+              <span class="skill-bars" role="img" aria-label="Tingkat Familiar: 1 dari 3"><i class="on"></i><i></i><i></i></span>
+            </div>
           </article>
-          <article class="skill-card reveal">
-            <div class="skill-card__icon" aria-hidden="true"><svg class="icon"><use href="#i-wrench"/></svg></div>
-            <h3>Perangkat &amp; Tools</h3>
-            <ul>
-              <li>Git dan GitHub</li>
-              <li>Multimeter, bench power supply</li>
-              <li>Solder dan rework SMD</li>
-            </ul>
+          <article class="skill-card" data-cat="software">
+            <div class="skill-top">
+              <span class="skill-icon" aria-hidden="true"><svg class="icon"><use href="#i-code-xml"/></svg></span>
+              <div>
+                <h3>C / C++</h3>
+                <span class="skill-cat">SOFTWARE</span>
+              </div>
+            </div>
+            <p class="skill-desc">Bahasa utama untuk memprogram embedded device.</p>
+            <div class="skill-foot">
+              <span class="skill-level">Practicing</span>
+              <span class="skill-bars" role="img" aria-label="Tingkat Practicing: 2 dari 3"><i class="on"></i><i class="on"></i><i></i></span>
+            </div>
+          </article>
+          <article class="skill-card" data-cat="software">
+            <div class="skill-top">
+              <span class="skill-icon" aria-hidden="true"><svg class="icon"><use href="#i-code-xml"/></svg></span>
+              <div>
+                <h3>Python</h3>
+                <span class="skill-cat">SOFTWARE</span>
+              </div>
+            </div>
+            <p class="skill-desc">Scripting, olah data sensor, dan otomasi sederhana.</p>
+            <div class="skill-foot">
+              <span class="skill-level">Familiar</span>
+              <span class="skill-bars" role="img" aria-label="Tingkat Familiar: 1 dari 3"><i class="on"></i><i></i><i></i></span>
+            </div>
+          </article>
+          <article class="skill-card" data-cat="systems">
+            <div class="skill-top">
+              <span class="skill-icon" aria-hidden="true"><svg class="icon"><use href="#i-settings"/></svg></span>
+              <div>
+                <h3>PLC &amp; Otomasi</h3>
+                <span class="skill-cat">SYSTEMS</span>
+              </div>
+            </div>
+            <p class="skill-desc">Ladder logic dan HMI sederhana pada Siemens S7-1200.</p>
+            <div class="skill-foot">
+              <span class="skill-level">Familiar</span>
+              <span class="skill-bars" role="img" aria-label="Tingkat Familiar: 1 dari 3"><i class="on"></i><i></i><i></i></span>
+            </div>
           </article>
         </div>
       </div>
@@ -540,6 +606,6 @@
     </div>
   </footer>
 
-  <script src="assets/js/main.js?v=1798726480" defer></script>
+  <script src="assets/js/main.js?v=1798726855" defer></script>
 </body>
 </html>

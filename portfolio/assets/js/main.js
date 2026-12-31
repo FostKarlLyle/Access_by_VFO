@@ -125,4 +125,21 @@
       lastTrigger = null;
     });
   }
+
+  /* ---------- Skill category filter ---------- */
+  var filterBtns = Array.prototype.slice.call(doc.querySelectorAll(".skill-filter"));
+  var skillCards = Array.prototype.slice.call(doc.querySelectorAll(".skill-card"));
+  filterBtns.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var f = btn.getAttribute("data-filter");
+      filterBtns.forEach(function (b) {
+        var on = b === btn;
+        b.classList.toggle("is-active", on);
+        b.setAttribute("aria-pressed", String(on));
+      });
+      skillCards.forEach(function (card) {
+        card.hidden = !(f === "all" || card.getAttribute("data-cat") === f);
+      });
+    });
+  });
 })();
