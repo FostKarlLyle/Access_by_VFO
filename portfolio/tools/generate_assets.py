@@ -125,7 +125,7 @@ def certificate(slug, title_lines, subtitle, issuer, year, kind):
         y += 42
     body = f"""
 {header()}
-  <rect width="{W}" height="{H}" fill="#FFFFFF"/>
+  <rect width="{W}" height="{H}" fill="#F8F9FA"/>
   {grid()}
   <rect x="18" y="18" width="{W-36}" height="{H-36}" fill="none" stroke="{BORDER}" stroke-width="1.5"/>
   <rect x="34" y="34" width="{W-68}" height="{H-68}" fill="none" stroke="{ACCENT}" stroke-width="1" opacity="0.5"/>
@@ -201,7 +201,7 @@ def chip(cx, cy, w=120, h=64, label="ESP32", color=INK):
         for i in range(6)
     )
     return (
-        f'<rect x="{cx-w/2}" y="{cy-h/2}" width="{w}" height="{h}" rx="7" fill="#FFFFFF" stroke="{color}" stroke-width="2.2"/>'
+        f'<rect x="{cx-w/2}" y="{cy-h/2}" width="{w}" height="{h}" rx="7" fill="#F8F9FA" stroke="{color}" stroke-width="2.2"/>'
         f'{pins}<text x="{cx}" y="{cy+6}" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="{color}">{label}</text>'
     )
 
@@ -234,7 +234,7 @@ def project_draw(slug):
             f'<circle cx="240" cy="400" r="9" fill="{A}"/>'
             f'<circle cx="430" cy="210" r="9" fill="{A}"/>'
             f'<circle cx="620" cy="262" r="9" fill="{A}"/>'
-            f'<rect x="300" y="120" width="120" height="70" rx="10" fill="#FFFFFF" stroke="{I}" stroke-width="2.4"/>'
+            f'<rect x="300" y="120" width="120" height="70" rx="10" fill="#F8F9FA" stroke="{I}" stroke-width="2.4"/>'
             f'<circle cx="322" cy="196" r="14" fill="none" stroke="{I}" stroke-width="2.4"/>'
             f'<circle cx="398" cy="196" r="14" fill="none" stroke="{I}" stroke-width="2.4"/>'
             f'<text x="360" y="160" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="{I}">PID</text>'
@@ -251,7 +251,7 @@ def project_draw(slug):
         )
         panel = (
             f'<g transform="rotate(-18 280 380)">'
-            f'<rect x="140" y="300" width="280" height="160" rx="6" fill="#FFFFFF" stroke="{I}" stroke-width="2.4"/>'
+            f'<rect x="140" y="300" width="280" height="160" rx="6" fill="#F8F9FA" stroke="{I}" stroke-width="2.4"/>'
             + "".join(f'<line x1="{140+70*i}" y1="300" x2="{140+70*i}" y2="460" stroke="{I}" stroke-width="1.2" opacity="0.5"/>' for i in range(1, 4))
             + "".join(f'<line x1="140" y1="{300+40*i}" x2="420" y2="{300+40*i}" stroke="{I}" stroke-width="1.2" opacity="0.5"/>' for i in range(1, 4))
             + "</g>"
@@ -263,7 +263,7 @@ def project_draw(slug):
             f'<line x1="230" y1="520" x2="330" y2="520" stroke="{I}" stroke-width="2.6"/>'
             f'<path d="M440 340 C 520 340, 520 250, 596 250" fill="none" stroke="{A}" stroke-width="2" stroke-dasharray="5 6"/>'
             f'<circle cx="596" cy="250" r="5" fill="{A}"/>'
-            f'<rect x="560" y="400" width="150" height="86" rx="9" fill="#FFFFFF" stroke="{I}" stroke-width="2.2"/>'
+            f'<rect x="560" y="400" width="150" height="86" rx="9" fill="#F8F9FA" stroke="{I}" stroke-width="2.2"/>'
             f'<text x="635" y="436" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="{I}">LOGGER</text>'
             f'<line x1="588" y1="452" x2="682" y2="452" stroke="{M}" stroke-width="1.4"/>'
             f'<text x="635" y="474" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="12" fill="{M}">SD · 4GB</text>'
@@ -282,7 +282,7 @@ def project_draw(slug):
             f'<line x1="382" y1="300" x2="470" y2="300" stroke="{I}" stroke-width="2.4"/>'
             f'{chip(560, 300, 150, 74, "LM317", A)}'
             f'<line x1="635" y1="300" x2="716" y2="300" stroke="{I}" stroke-width="2.4"/>'
-            f'<circle cx="726" cy="300" r="11" fill="#FFFFFF" stroke="{I}" stroke-width="2.4"/>'
+            f'<circle cx="726" cy="300" r="11" fill="#F8F9FA" stroke="{I}" stroke-width="2.4"/>'
             f'<line x1="720" y1="294" x2="732" y2="306" stroke="{I}" stroke-width="2"/>'
             f'<line x1="732" y1="294" x2="720" y2="306" stroke="{I}" stroke-width="2"/>'
             + "".join(
@@ -309,7 +309,7 @@ def project_draw(slug):
             + f'<circle cx="560" cy="230" r="26" fill="none" stroke="{I}" stroke-width="2.4"/>'
             + f'<line x1="560" y1="204" x2="560" y2="256" stroke="{I}" stroke-width="2.4"/>'
             + f'<line x1="534" y1="230" x2="586" y2="230" stroke="{I}" stroke-width="2.4"/>'
-            + f'<rect x="120" y="190" width="120" height="64" rx="9" fill="#FFFFFF" stroke="{I}" stroke-width="2.2"/>'
+            + f'<rect x="120" y="190" width="120" height="64" rx="9" fill="#F8F9FA" stroke="{I}" stroke-width="2.2"/>'
             + f'<text x="180" y="228" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="{I}">POMPA</text>'
             + f'<path d="M240 222 h50" stroke="{A}" stroke-width="2.4"/>'
             + f'<path d="M284 214 l12 8 -12 8" fill="none" stroke="{A}" stroke-width="2.4"/>'
@@ -322,9 +322,9 @@ def project_draw(slug):
         f'<circle cx="640" cy="330" r="34" fill="none" stroke="{I}" stroke-width="2.6"/>'
         f'<line x1="200" y1="296" x2="640" y2="296" stroke="{I}" stroke-width="2.6"/>'
         f'<line x1="200" y1="364" x2="640" y2="364" stroke="{I}" stroke-width="2.6"/>'
-        f'<rect x="300" y="252" width="64" height="44" rx="5" fill="#FFFFFF" stroke="{I}" stroke-width="2.2"/>'
+        f'<rect x="300" y="252" width="64" height="44" rx="5" fill="#F8F9FA" stroke="{I}" stroke-width="2.2"/>'
         f'<rect x="440" y="252" width="64" height="44" rx="5" fill="rgba(82,125,168,0.14)" stroke="{A}" stroke-width="2.2"/>'
-        f'<rect x="120" y="120" width="150" height="96" rx="9" fill="#FFFFFF" stroke="{I}" stroke-width="2.4"/>'
+        f'<rect x="120" y="120" width="150" height="96" rx="9" fill="#F8F9FA" stroke="{I}" stroke-width="2.4"/>'
         + "".join(f'<line x1="{134+i*26}" y1="134" x2="{134+i*26}" y2="202" stroke="{I}" stroke-width="1.2" opacity="0.5"/>' for i in range(5))
         + f'<text x="195" y="112" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="{I}">S7-1200</text>'
         f'<line x1="560" y1="296" x2="560" y2="212" stroke="{A}" stroke-width="2.2"/>'
