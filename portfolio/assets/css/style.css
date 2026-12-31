@@ -376,6 +376,36 @@ ul { margin: 0; padding: 0; list-style: none; }
 .social-btn:hover { border-color: var(--accent); color: var(--accent-ink); }
 .social-btn .icon { width: 18px; height: 18px; }
 
+
+/* ---------- Dark accent: Contact & footer (charcoal + soft blue) ---------- */
+.section--dark {
+  --dark-text: #F8F9FA;
+  --dark-muted: #A9B3C0;
+  --dark-line: #3A4150;
+  --dark-blue: #8DB0D6;
+  background: var(--ink); color: var(--dark-text);
+  border-block: 1px solid var(--ink);
+}
+.section--dark h2 { color: var(--dark-text); }
+.section--dark .eyebrow { color: var(--dark-blue); }
+.section--dark .eyebrow::before { background: var(--dark-blue); }
+.section--dark .contact__lead { color: var(--dark-muted); }
+.section--dark .btn--primary { background: #7FA3C7; color: var(--ink); }
+.section--dark .btn--primary:hover { background: #A8C4E0; color: var(--ink); }
+.section--dark .btn--ghost { background: transparent; color: var(--dark-text); border-color: var(--dark-line); }
+.section--dark .btn--ghost:hover { border-color: var(--dark-blue); color: var(--dark-blue); }
+.section--dark .contact__link { background: #2E3440; border-color: var(--dark-line); color: var(--dark-text); }
+.section--dark .contact__link:hover { background: #343B49; border-color: var(--dark-blue); color: var(--dark-text); }
+.section--dark .contact__link-icon { background: #3A4150; color: var(--dark-blue); }
+.section--dark .contact__link-text small { color: var(--dark-muted); }
+.section--dark .contact__link .icon-arrow { color: var(--dark-muted); }
+.section--dark .contact__link:hover .icon-arrow { color: var(--dark-blue); }
+
+.site-footer--dark { background: #1C2029; border-top: 1px solid #2E3440; }
+.site-footer--dark p { color: var(--dark-muted); }
+.site-footer--dark .social-btn { background: #252A34; border-color: #3A4150; color: var(--dark-text); }
+.site-footer--dark .social-btn:hover { border-color: var(--dark-blue); color: var(--dark-blue); }
+
 /* ---------- Reveal (minimal) ---------- */
 .reveal { opacity: 0; transform: translateY(8px); transition: opacity var(--t-slow) var(--ease), transform var(--t-slow) var(--ease); }
 .reveal.is-visible { opacity: 1; transform: none; }
