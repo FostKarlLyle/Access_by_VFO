@@ -440,3 +440,41 @@ ul { margin: 0; padding: 0; list-style: none; }
   *, *::before, *::after { transition-duration: 1ms !important; animation-duration: 1ms !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* ---------- Neon accent (blue glow on dark) ---------- */
+:root {
+  --neon: #5CC8FF;
+  --glow-sm: 0 0 8px rgba(92, 200, 255, 0.55);
+  --glow-md: 0 0 14px rgba(92, 200, 255, 0.45), 0 0 30px rgba(92, 200, 255, 0.16);
+}
+
+/* Hero geometric lines glow softly */
+.hero__accent { color: var(--neon); opacity: 0.4; filter: drop-shadow(0 0 6px rgba(92, 200, 255, 0.5)); }
+
+/* Eyebrow dash and active nav underline */
+.eyebrow::before, .section--dark .eyebrow::before { background: var(--neon); box-shadow: var(--glow-sm); }
+.nav__link.is-active::after { background: var(--neon); box-shadow: var(--glow-sm); }
+
+/* Primary button: glow on hover/focus */
+.btn--primary:hover { background: var(--neon); box-shadow: var(--glow-md); color: var(--bg); }
+.btn--primary:focus-visible { box-shadow: var(--glow-md); }
+
+/* Ghost button, logo mark, photo frame */
+.btn--ghost:hover { border-color: var(--neon); box-shadow: var(--glow-sm); }
+.logo:hover .logo__mark { border-color: var(--neon); box-shadow: var(--glow-sm); }
+.hero__photo-frame { transition: box-shadow var(--t-slow) var(--ease), border-color var(--t-slow) var(--ease); }
+.hero__photo:hover .hero__photo-frame { border-color: var(--neon); box-shadow: var(--glow-sm); }
+
+/* Timeline current marker */
+.timeline__item.is-current::before { background: var(--neon); border-color: var(--neon); box-shadow: var(--glow-sm); }
+
+/* Card hovers: neon border */
+.skill-card:hover, .cert:hover { border-color: var(--neon); box-shadow: var(--glow-sm); }
+.project-card:hover { border-color: var(--neon); box-shadow: var(--glow-md); }
+.contact__link:hover { border-color: var(--neon); box-shadow: var(--glow-sm); }
+.social-btn:hover { border-color: var(--neon); color: var(--neon); box-shadow: var(--glow-sm); }
+.nav__link:hover { color: var(--neon); }
+
+/* Icons in accent color glow subtly */
+.info-item__icon .icon, .skill-card__icon .icon { color: var(--neon); }
+.skill-card__icon, .info-item__icon { box-shadow: inset 0 0 0 1px rgba(92, 200, 255, 0.18); }
